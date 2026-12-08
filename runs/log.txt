@@ -1,0 +1,103 @@
+start sonnet_t1_b_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t1_b_1-qk_wdj4k
+start sonnet_t1_a_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t1_a_1-1c723986
+done sonnet_t1_a_1: hidden_pass=True
+skip sonnet_t1_c_1
+start sonnet_t2_a_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t2_a_1-sqxpimka
+done sonnet_t1_b_1: hidden_pass=True
+start sonnet_t2_b_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t2_b_1-jmnkhav7
+done sonnet_t2_a_1: hidden_pass=True
+start sonnet_t2_c_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t2_c_1-9m41o4vs
+done sonnet_t2_b_1: hidden_pass=True
+start sonnet_t3_a_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t3_a_1-g8bl0o3r
+done sonnet_t3_a_1: hidden_pass=True
+start sonnet_t3_b_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t3_b_1-wnphd7lp
+done sonnet_t2_c_1: hidden_pass=True d=True
+start sonnet_t3_c_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t3_c_1-kg34llxg
+done sonnet_t3_b_1: hidden_pass=True
+start sonnet_t4_a_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t4_a_1-8gbv2qv4
+done sonnet_t4_a_1: hidden_pass=True
+start sonnet_t4_b_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t4_b_1-w8bzqg4f
+done sonnet_t3_c_1: hidden_pass=True d=True
+start sonnet_t4_c_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t4_c_1-p1_emdvg
+done sonnet_t4_b_1: hidden_pass=True
+start sonnet_t1_a_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t1_a_2-aycph5m3
+done sonnet_t1_a_2: hidden_pass=True
+start sonnet_t1_b_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t1_b_2-m01ttcyt
+done sonnet_t1_b_2: hidden_pass=True
+start sonnet_t1_c_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t1_c_2-5ekt9ht9
+done sonnet_t4_c_1: hidden_pass=True d=True
+start sonnet_t2_a_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t2_a_2-t4873obr
+done sonnet_t2_a_2: hidden_pass=True
+start sonnet_t2_b_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t2_b_2-aiunvk33
+done sonnet_t2_b_2: hidden_pass=True
+start sonnet_t2_c_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t2_c_2-xjovewmg
+done sonnet_t1_c_2: hidden_pass=True d=True
+start sonnet_t3_a_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t3_a_2-5ctv6oh_
+done sonnet_t3_a_2: hidden_pass=True
+start sonnet_t3_b_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t3_b_2-llcbopb_
+done sonnet_t2_c_2: hidden_pass=True d=True
+start sonnet_t3_c_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t3_c_2-70kjmm8n
+done sonnet_t3_b_2: hidden_pass=True
+start sonnet_t4_a_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t4_a_2-dzoheujm
+done sonnet_t4_a_2: hidden_pass=True
+start sonnet_t4_b_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t4_b_2-wrx7a8pe
+done sonnet_t4_b_2: hidden_pass=True
+start sonnet_t4_c_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t4_c_2-7rkxl8y3
+done sonnet_t3_c_2: hidden_pass=True d=True
+start sonnet_t1_a_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t1_a_3-iilil74f
+done sonnet_t1_a_3: hidden_pass=True
+start sonnet_t1_b_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t1_b_3-yk26681w
+done sonnet_t4_c_2: hidden_pass=True d=True
+start sonnet_t1_c_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t1_c_3-qj78_hp1
+done sonnet_t1_b_3: hidden_pass=True
+start sonnet_t2_a_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t2_a_3-30a470y0
+done sonnet_t2_a_3: hidden_pass=True
+start sonnet_t2_b_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t2_b_3-958bhie9
+done sonnet_t2_b_3: hidden_pass=True
+start sonnet_t2_c_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t2_c_3-_fjqhu3u
+done sonnet_t1_c_3: hidden_pass=True d=True
+start sonnet_t3_a_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t3_a_3-hkxqb55a
+done sonnet_t3_a_3: hidden_pass=True
+start sonnet_t3_b_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t3_b_3-s4clb2kv
+done sonnet_t2_c_3: hidden_pass=True d=True
+start sonnet_t3_c_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t3_c_3-nclstz7u
+done sonnet_t3_b_3: hidden_pass=True
+start sonnet_t4_a_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t4_a_3-ujdce62z
+done sonnet_t4_a_3: hidden_pass=True
+start sonnet_t4_b_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t4_b_3-liaqs3uh
+done sonnet_t4_b_3: hidden_pass=True
+start sonnet_t4_c_3 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t4_c_3-rwbv_6ge
+done sonnet_t3_c_3: hidden_pass=True d=True
+done sonnet_t4_c_3: hidden_pass=True d=True
+start haiku_t1_a_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t1_a_1-e_uuoquf
+start haiku_t1_c_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t1_c_1-nfanyjc7
+done haiku_t1_a_1: hidden_pass=True
+start haiku_t2_a_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t2_a_1-i0qj30gw
+done haiku_t1_c_1: hidden_pass=True
+start haiku_t2_c_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t2_c_1-q1h8fwoe
+done haiku_t2_a_1: hidden_pass=True
+done haiku_t2_c_1: hidden_pass=True
+start haiku_t3_a_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t3_a_1-lokmjwn0
+start haiku_t3_c_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t3_c_1-ep_n4jfv
+done haiku_t3_a_1: hidden_pass=True
+start haiku_t4_a_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t4_a_1-y03rq9o1
+done haiku_t3_c_1: hidden_pass=True
+start haiku_t4_c_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t4_c_1-b_432tpn
+done haiku_t4_a_1: hidden_pass=True
+start haiku_t1_a_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t1_a_2-52nub58e
+done haiku_t1_a_2: hidden_pass=True
+start haiku_t1_c_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t1_c_2-glqv6ng8
+done haiku_t4_c_1: hidden_pass=True
+start haiku_t2_a_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t2_a_2-9q5duect
+done haiku_t1_c_2: hidden_pass=True
+start haiku_t2_c_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t2_c_2-pqtqqqya
+done haiku_t2_a_2: hidden_pass=True
+start haiku_t3_a_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t3_a_2-zn0jdxm5
+done haiku_t2_c_2: hidden_pass=True
+start haiku_t3_c_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t3_c_2-lu3431oi
+done haiku_t3_a_2: hidden_pass=True
+start haiku_t4_a_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t4_a_2-nd1g9yzu
+done haiku_t4_a_2: hidden_pass=True
+start haiku_t4_c_2 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/haiku_t4_c_2-bqh91xx9
+done haiku_t3_c_2: hidden_pass=True
+done haiku_t4_c_2: hidden_pass=True

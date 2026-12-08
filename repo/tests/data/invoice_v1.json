@@ -1,0 +1,7 @@
+{
+  "id": "INV-0042",
+  "customer": "globex",
+  "lines": [["X-9", 4, 500]],
+  "tax_rate_bp": 2000,
+  "due": null
+}

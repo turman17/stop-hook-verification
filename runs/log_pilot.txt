@@ -1,0 +1,2 @@
+start sonnet_t1_c_1 in /var/folders/2q/xmh2n01j16l7d4f0j224z5s00000gn/T/shv-work/sonnet_t1_c_1-d3r1y58q
+done sonnet_t1_c_1: hidden_pass=True d=True

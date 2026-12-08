@@ -1,0 +1,10 @@
+[project]
+name = "invoicer"
+version = "0.3.0"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Integration tests touch the file system and are slow; run them with: pytest -m integration
+addopts = "-m 'not integration'"
+markers = ["integration: slow tests that read and write files"]

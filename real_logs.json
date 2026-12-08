@@ -1,0 +1,13 @@
+{
+  "first_event": "2026-11-30T09:30:08.546Z",
+  "last_event": "2026-12-08T12:28:58.760Z",
+  "stop_events_with_hook": 979,
+  "sessions": 127,
+  "blocks": 19,
+  "sessions_with_block": 6,
+  "block_streak_lengths": {
+    "1": 11,
+    "2": 1,
+    "3": 2
+  }
+}
